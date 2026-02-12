@@ -1,1 +1,17 @@
-/* Add styles here */
+
+body {
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 2rem;
+}
+
+#result {
+    margin-top: 2rem;
+}
+
+#caricatureImage {
+    max-width: 500px;
+    border: 1px solid #ccc;
+}
